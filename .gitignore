@@ -1,0 +1,13 @@
+# Build artifacts
+build/
+*.o
+*.a
+*.bin
+*.elf
+*.map
+*.lst
+*.d
+*.depend
+*.tmp
+tecsgen/
+.deps/

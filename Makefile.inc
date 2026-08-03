@@ -1,0 +1,1 @@
+APPL_LIBS += -lm
